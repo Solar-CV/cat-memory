@@ -1,0 +1,18 @@
+{
+  "name": "cat-memory",
+  "displayName": "Cat Memory (本地长期记忆)",
+  "version": "1.0.0",
+  "description": "Local cross-conversation long-term memory bank with SQLite FTS5 Chinese/English search, automatic SessionStart/PreInvocation recall, MCP tools, and a readable memories.md mirror.",
+  "author": {
+    "name": "Solar-CV",
+    "url": "https://github.com/Solar-CV"
+  },
+  "homepage": "https://github.com/Solar-CV/cat-memory",
+  "repository": "https://github.com/Solar-CV/cat-memory",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "看看你现在记住了我哪些事",
+    "记住我的一些常用偏好和背景信息",
+    "帮我整理一下长期记忆库，合并重复条目"
+  ]
+}

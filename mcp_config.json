@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "cat-memory": {
+      "command": "python3",
+      "args": [
+        "./scripts/mcp_server.py"
+      ],
+      "env": {
+        "PYTHONUTF8": "1",
+        "PYTHONIOENCODING": "utf-8"
+      }
+    }
+  }
+}
